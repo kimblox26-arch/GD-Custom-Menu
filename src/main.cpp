@@ -1,3 +1,4 @@
+
 #include <Geode/Geode.hpp>
 #include <Geode/modify/MenuLayer.hpp>
 
@@ -46,3 +47,4 @@ class $modify(MyMenuLayer, MenuLayer) {
         )->show();
     }
 };
+
