@@ -1,0 +1,14 @@
+{
+    "geode": "v6.0.0",
+    "gd": {
+        "android": "2.2091"
+    },
+    "id": "custom.gdmenu",
+    "name": "GD Custom Menu",
+    "version": "v1.0.0",
+    "developer": "Custom Developer",
+    "description": "Custom in-game menu for Geometry Dash",
+    "dependencies": {
+        "geode.node-ids": ">=v1.23.3"
+    }
+}
