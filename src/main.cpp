@@ -57,7 +57,7 @@ class $modify(MyMenuLayer, MenuLayer) {
         );
 
         auto title = CCLabelBMFont::create(
-            "J.A.R.V.I.S. MENU",
+            "J.A.R.V.I.S. MENU v1.0.1",
             "bigFont.fnt"
         );
 
