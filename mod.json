@@ -5,7 +5,7 @@
     },
     "id": "custom.gdmenu",
     "name": "GD Custom Menu",
-    "version": "v1.0.1",
+    "version": "v1.0.2",
     "developer": "Custom Developer",
     "description": "Custom in-game menu for Geometry Dash",
     "dependencies": {
